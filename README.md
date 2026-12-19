@@ -1,6 +1,8 @@
 # A weekend in Hampi
 Live Demo Link: https://harshupadhyay14.github.io/Hamp-Weekend/
-One-page site for weekend travellers from Bengaluru. Plain HTML and CSS, no build step. Open `index.html`.
+
+
+# One-page site for weekend travellers from Bengaluru. Plain HTML and CSS, no build step. Open `index.html`.
 
 <img width="947" height="411" alt="Screenshot 2026-12-20 000552" src="https://github.com/user-attachments/assets/f3e83928-41ae-439f-aff5-1134a705c0b4" />
 <img width="947" height="413" alt="Screenshot 2026-12-20 000604" src="https://github.com/user-attachments/assets/f30155f8-c887-4e60-ac90-c61d0166dbc4" />
