@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A weekend in Hampi from Bengaluru</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2440;--stone:#eceef0;--paddy:#2f6b4f;--sun:#f4b13e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:1.0625rem/1.65 Figtree,system-ui,sans-serif;background:var(--stone);color:var(--ink)}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);max-width:12ch}
+h2{font-size:clamp(1.8rem,4vw,2.75rem)}
+h3{font-size:1.6rem;margin-bottom:.5rem}
+.hero{min-height:92svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:1.25rem;padding:2rem max(1.25rem,calc(50% - 34rem)) 3.5rem;color:#fff;background:linear-gradient(transparent 25%,rgba(29,36,64,.9)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Hampi_-_Hemakuta_Hill,_Virupaksha_Temple.jpg?width=1920") center/cover var(--ink)}
+.hero p{max-width:34rem;font-size:1.2rem}
+.button{background:var(--sun);color:var(--ink);font-weight:600;padding:.85rem 1.5rem;border-radius:4px;text-decoration:none}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+main,footer{max-width:70rem;margin:auto;padding:4.5rem 1.25rem}
+article{display:grid;gap:1.25rem;margin-top:3.5rem}
+img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#cfd3d8}
+.when{color:var(--paddy);font-weight:600}
+.tip{margin-top:4.5rem;background:var(--paddy);color:#fff;padding:2rem;border-radius:6px}
+.tip p{max-width:60ch;margin-top:.75rem}
+footer{padding-block:2rem;font-size:.875rem}
+footer a{color:inherit}
+@media (min-width:760px){
+ article{grid-template-columns:3fr 2fr;gap:3rem;align-items:center}
+ article:nth-of-type(even){grid-template-columns:2fr 3fr}
+ article:nth-of-type(even) img{order:2}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>Trade one weekend for Hampi</h1>
+  <p>An overnight ride from Bengaluru takes you to the ruins of the Vijayanagara capital, set among boulders and banana fields.</p>
+  <a class="button" href="#highlights">See the highlights</a>
+</header>
+<main id="highlights">
+  <h2>Your weekend, in three stops</h2>
+<article>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hampi_virupaksha_temple.jpg?width=900" alt="The tower and courtyards of Virupaksha Temple" loading="lazy">
+  <div><p class="when">Saturday morning</p><h3>Virupaksha Temple</h3><p>Start at the living temple at the end of Hampi Bazaar. Its tall gateway tower makes it easy to find, and worship still goes on inside.</p></div>
+</article>
+<article>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hampi,_India,_Granite_boulders_of_Matanga_Hill.jpg?width=900" alt="Granite boulders on Matanga Hill" loading="lazy">
+  <div><p class="when">Saturday sunset</p><h3>Matanga Hill</h3><p>Climb through giant granite boulders for a wide view of ruins, banana fields and the Tungabhadra river. Wear shoes with grip and carry a torch for the way down.</p></div>
+</article>
+<article>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hampi,_Vittala_Temple,_chariot_(9881832023).jpg?width=900" alt="The stone chariot at Vittala Temple" loading="lazy">
+  <div><p class="when">Sunday morning</p><h3>Vittala Temple</h3><p>See the stone chariot, Hampi’s best-known sight, and the carved pillared halls around it. Leave time for the walk in from the drop-off point.</p></div>
+</article>
+  <aside class="tip">
+    <h2>Weekend traveller tip</h2>
+    <p>Leave Bengaluru on Friday night by train or sleeper bus to Hosapete, the nearest railway station, then take a local bus or auto to Hampi. Book both directions early, especially for holiday weekends.</p>
+  </aside>
+</main>
+<footer><p>Photos from Wikimedia Commons:</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:Hampi_-_Hemakuta_Hill,_Virupaksha_Temple.jpg">Hero: Ingo Mehling, CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Hampi_virupaksha_temple.jpg">Virupaksha Temple photo (author and licence)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Hampi,_India,_Granite_boulders_of_Matanga_Hill.jpg">Matanga Hill: Vyacheslav Argenberg, CC BY 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Hampi,_Vittala_Temple,_chariot_(9881832023).jpg">Stone chariot: Arian Zwegers (licence on file page)</a></li></ul><p>Fonts: Bricolage Grotesque and Figtree (Google Fonts).</p></footer>
+</body>
+</html>
